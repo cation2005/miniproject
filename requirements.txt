@@ -1,10 +1,10 @@
+streamlit
 pandas
 numpy
-geopandas
-scikit-learn
-statsmodels
-streamlit
+plotly
 folium
 streamlit-folium
+statsmodels
+scikit-learn
+joblib
 requests
-python-dotenv
